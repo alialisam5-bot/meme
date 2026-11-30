@@ -1,0 +1,13 @@
+
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "random-image-worker",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-29",
+  "r2_buckets": [
+    {
+      "binding": "GALLERY",
+      "bucket_name": "random-gallery"
+    }
+  ]
+}
